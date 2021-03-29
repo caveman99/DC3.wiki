@@ -1,0 +1,1 @@
+[Homepage](https://othernet.is/) | [Forum](https://forums.othernet.is/) | [Dreamcatcher DC4](https://othernet.is/products/dreamcatcher-circuit-board) | [Othernet Status](https://status.othernet.is/)
